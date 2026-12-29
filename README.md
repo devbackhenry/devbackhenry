@@ -17,7 +17,7 @@ Aprendi a programar construindo um produto real, a Conecta Off-Road. Entender co
 
 A **[Conecta Off-Road](https://conectaoffroad.com.br)** é uma plataforma de inscrição para eventos de trilha e off-road. Sou cofundador e único desenvolvedor, e uso IA (Claude e Lovable) no desenvolvimento.
 
-- **3 eventos** realizados, com **199 inscrições pagas** e **mais de R$ 20 mil** movimentados
+- **3 eventos** realizados, com **287 inscrições pagas** e **mais de R$ 26 mil** movimentados
 - Checkout em etapas, com vários ingressos por compra e Pix pelo Mercado Pago
 - Check-in por QR Code
 - Painel do organizador com métricas e exportação em CSV
