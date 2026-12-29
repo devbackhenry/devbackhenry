@@ -1,51 +1,56 @@
-<h1 align="center">Olá, eu sou o Henry 👋</h1>
-<p align="center">Dev front-end em formação · Fundador da <a href="https://conectaoffroad.com.br">Conecta Off-Road</a></p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/joaohenrydev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="https://conectaoffroad.com.br"><img src="https://img.shields.io/badge/Conecta_Off--Road-F7941D?style=flat" /></a>
-</p>
-
----
-
-### 🚵 Sobre mim
-
-- 🚀 Fundador e único dev da **[Conecta Off-Road](https://conectaoffroad.com.br)** — plataforma de inscrição para eventos off-road, já processou **R$20 mil+** em **3 eventos** e **199 inscrições pagas**
-- 🎓 Cursando Análise e Desenvolvimento de Sistemas (ADS)
-- 💻 Trabalho todo dia com React, TypeScript, Vite, Tailwind CSS e Supabase
-- 🤖 Uso Claude e Lovable como parte real do fluxo de desenvolvimento, não só de curiosidade
-- 📚 Estudando Node.js e SQL/PostgreSQL agora
-- 🎯 Aberto a oportunidades de estágio ou vaga júnior em desenvolvimento web
-
-### 🛠️ Stack
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=devbackhenry&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devbackhenry&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-
 <!--
-**devbackhenry/devbackhenry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  O terminal do topo são dois arquivos: assets/terminal.svg (computador) e assets/terminal-celular.svg (celular).
+  Para atualizar, abra os dois aqui no GitHub e troque os textos. Não precisa de site externo.
 -->
+
+<a href="https://github.com/devbackhenry/devbackhenry"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/devbackhenry/devbackhenry/main/assets/terminal-celular.svg"><img src="https://raw.githubusercontent.com/devbackhenry/devbackhenry/main/assets/terminal.svg" alt="Terminal com o comando neofetch. João Henry, suporte de TI e redes em Recife, PE. Foco em cibersegurança (Blue Team/SOC). Cofundador e dev da Conecta Off-Road. ADS na UNIFBV, 2026 a 2028. Infra: redes, MikroTik, Windows e backup. Web: React, TypeScript, Tailwind e Supabase. IA: Claude e Lovable. Estudando CS50, redes e cibersegurança."></picture></a>
+
+<a href="https://www.linkedin.com/in/joaohenrydev"><img src="https://raw.githubusercontent.com/devbackhenry/devbackhenry/main/assets/link-linkedin.svg" alt="LinkedIn"></a> <a href="https://conectaoffroad.com.br"><img src="https://raw.githubusercontent.com/devbackhenry/devbackhenry/main/assets/link-conecta.svg" alt="Site da Conecta Off-Road"></a>
+
+### `$ cat sobre.md`
+
+Cuido da TI de um escritório de advocacia em Recife: atendimento aos usuários, rede, servidor de arquivos e backup. Estou direcionando a carreira para cibersegurança, com foco em defesa (Blue Team/SOC).
+
+Aprendi a programar construindo um produto real, a Conecta Off-Road. Entender como uma aplicação é feita por dentro me ajuda a enxergar como ela pode ser atacada e protegida.
+
+### `$ cat conecta-offroad.md`
+
+A **[Conecta Off-Road](https://conectaoffroad.com.br)** é uma plataforma de inscrição para eventos de trilha e off-road. Sou cofundador e único desenvolvedor, e uso IA (Claude e Lovable) no desenvolvimento.
+
+- **3 eventos** realizados, com **199 inscrições pagas** e **mais de R$ 20 mil** movimentados
+- Checkout em etapas, com vários ingressos por compra e Pix pelo Mercado Pago
+- Check-in por QR Code
+- Painel do organizador com métricas e exportação em CSV
+
+O código fica em um repositório privado, por ser um produto comercial.
+
+### `$ tree stack`
+
+```text
+stack
+├── infra
+│   ├── help desk e Windows
+│   ├── redes, Wi-Fi e MikroTik
+│   ├── servidor de arquivos
+│   ├── backup
+│   └── antivírus corporativo
+├── front-end
+│   ├── React, TypeScript, Vite
+│   └── Tailwind CSS, Framer Motion
+├── back-end
+│   ├── Supabase (PostgreSQL)
+│   └── Pix com Mercado Pago
+└── ferramentas
+    ├── Git e GitHub
+    └── Claude e Lovable
+```
+
+### `$ tail estudos.log`
+
+- `agora` CS50, introdução à ciência da computação de Harvard
+- `agora` Redes de computadores, na Udemy
+- `agora` Trilha Analista de Cibersegurança Júnior, da Cisco
+- `agora` Análise e Desenvolvimento de Sistemas, na UNIFBV (conclusão em 2028)
+- `ok` [Introduction to Cybersecurity](https://www.credly.com/badges/b390c4fe-7a77-48aa-89eb-1dad71694917), da Cisco (dez/2026)
+- `ok` [Claude Code 101](https://academy.claude.com/verify/bee1022479f02ea59089b0060bfe3d58), da Anthropic (nov/2026)
+- `ok` Técnico em Desenvolvimento de Sistemas, na ETE (2024)
